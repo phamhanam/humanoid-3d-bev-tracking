@@ -4,12 +4,28 @@
 
 [![Open In Colab](https://img.shields.io/badge/Open_in-Colab-blue?logo=googlecolab&logoColor=white)](https://colab.research.google.com/drive/162E1aEhfj7T36p7RcUVh_iFSnL-VY1YG?usp=sharing)
 
-[![Python 3.10+](https://shields.io)]()
-[![PyTorch](https://shields.io)]()
-[![YOLO26](https://shields.io)]()
-[![OpenCV](https://shields.io)]()
-[![Kalman Filter](https://shields.io)]()
-[![Sensor Fusion](https://shields.io)]()
+<!-- Performance & Result Highlights -->
+<p align="left">
+  <img src="https://img.shields.io/badge/Latency-16.0_ms_%2F_62.6_FPS-00C853?style=for-the-badge" alt="FPS"/>
+  <img src="https://img.shields.io/badge/BEV_RMSE--72%25_(0.159m)-0EA5E9?style=for-the-badge" alt="BEV RMSE"/>
+  <img src="https://img.shields.io/badge/ID_Switches-0-success?style=for-the-badge" alt="ID Switches"/>
+  <img src="https://img.shields.io/badge/IMU_Sync_Corr-0.96-F59E0B?style=for-the-badge" alt="IMU Sync"/>
+  <img src="https://img.shields.io/badge/License-MIT-lightgrey?style=for-the-badge" alt="License"/>
+</p>
+
+<!-- Tech Stack -->
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
+  <img src="https://img.shields.io/badge/Ultralytics-YOLO26n-111F68?style=for-the-badge" alt="YOLO26"/>
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/SciPy-Hungarian-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white" alt="SciPy"/>
+  <img src="https://img.shields.io/badge/FilterPy-3D_Kalman_Filter-4B5563?style=for-the-badge" alt="Kalman Filter"/>
+  <img src="https://img.shields.io/badge/Sensor_Fusion-Camera_%2B_IMU-7C3AED?style=for-the-badge" alt="Sensor Fusion"/>
+  <img src="https://img.shields.io/badge/Google_Colab-T4_GPU-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Google Colab"/>
+  <img src="https://img.shields.io/badge/NVIDIA-CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA CUDA"/>
+</p>
 
 ![Demo](assets/demo_preview.gif)
 
