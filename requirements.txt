@@ -1,0 +1,6 @@
+ultralytics
+filterpy
+scipy
+pandas
+matplotlib
+opencv-python-headless
